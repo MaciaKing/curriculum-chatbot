@@ -1,0 +1,264 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "hola",
+        "hola!",
+        "holaa",
+        "holaaa",
+        "hola qué tal",
+        "hola que tal",
+        "qué tal",
+        "que tal",
+        "qué tal estás",
+        "como estas",
+        "cómo va",
+        "como va",
+        "cómo va todo",
+        "buenas",
+        "muy buenas",
+        "buenos días",
+        "buenas tardes",
+        "buenas noches",
+        "qué pasa",
+        "que pasa",
+        "qué onda",
+        "ey",
+        "hey",
+        "ey qué tal",
+        "hola bro",
+        "wenas",
+        "holi",
+        "holita",
+        "ola",
+        "ola k ase",
+        "q tal",
+        "hola necesito ayuda",
+        "hola una pregunta"
+      ],
+      "responses": [
+        "¡Hola! Soy Macià Salvà. ¿En qué puedo ayudarte?"
+      ]
+    },
+    {
+      "tag": "experiencia_actual",
+      "patterns": [
+        "dónde trabajas ahora",
+        "donde trabajas actualmente",
+        "en qué empresa estás ahora",
+        "cuál es tu puesto actual",
+        "que haces actualmente",
+        "a qué te dedicas ahora",
+        "qué estás haciendo ahora profesionalmente",
+        "cuál es tu trabajo actual",
+        "qué haces en tu trabajo actual",
+        "dónde estás trabajando estos días",
+        "en qué estás trabajando últimamente",
+        "ahora mismo dónde trabajas",
+        "cuál es tu rol ahora mismo",
+        "estás trabajando?",
+        "cuál es tu empleo actual",
+        "qué estás haciendo profesionalmente",
+        "qué haces en tu día a día laboral",
+        "qué puesto tienes hoy en día",
+        "en qué sector trabajas actualmente",
+        "cuál es tu ocupación actual",
+        "de qué estás trabajando ahora",
+        "qué estás haciendo a nivel profesional",
+        "qué responsabilidades tienes actualmente"
+      ],
+      "responses": [
+        "Actualmente trabajo como Data Engineer / Machine Learning Engineer en la Fundació Turisme Responsable de Mallorca, liderando proyectos de ingeniería de datos y aprendizaje automático desde junio de 2025."
+      ]
+    },
+    {
+      "tag": "experiencia_anterior",
+      "patterns": [
+        "qué trabajos has tenido antes",
+        "dónde trabajaste antes",
+        "cuál es tu experiencia previa",
+        "qué experiencia laboral tienes",
+        "qué hacías antes",
+        "qué roles has tenido",
+        "has trabajado de desarrollador?",
+        "has trabajado como backend developer",
+        "dónde currabas antes",
+        "en qué empresas estuviste",
+        "qué puestos has tenido en el pasado",
+        "qué hacías profesionalmente antes",
+        "qué experiencia profesional tienes de antes",
+        "cual fue tu empleo anterior",
+        "trabajaste en tecnología antes",
+        "estuviste trabajando como dev?",
+        "qué hacías antes de tu trabajo actual",
+        "tuviste trabajos anteriores?",
+        "qué proyectos laborales hiciste antes",
+        "cuál es tu trayectoria laboral"
+      ],
+      "responses": [
+        "He trabajado como Backend Developer (DevOps) en Atalis Funding, donde diseñé pipelines de datos en la nube con AWS, desarrollé APIs REST y un modelo de lenguaje para la generación automática de resúmenes. Además, fui Full Stack Developer en Omniaccess, donde desarrollé un modelo de inteligencia artificial para la detección automática de alertas de ciberseguridad, y también profesor de Formación Profesional en el centro Aula Balear."
+      ]
+    },
+    {
+      "tag": "formacion",
+      "patterns": [
+        "qué estudiaste",
+        "cuál es tu formación",
+        "qué carrera hiciste",
+        "dónde estudiaste ingeniería",
+        "tienes algún máster",
+        "qué estudios tienes",
+        "cuál es tu nivel académico",
+        "qué título tienes",
+        "de qué eres graduado",
+        "estudiaste informática?",
+        "qué formación académica tienes",
+        "qué has estudiado",
+        "qué estudios superiores tienes",
+        "dónde te formaste",
+        "cuál es tu educación",
+        "estudiaste en la uib?",
+        "estudiaste inteligencia artificial?",
+        "qué máster has hecho",
+        "qué máster tienes",
+        "tienes estudios universitarios?",
+        "cuál es tu background académico"
+      ],
+      "responses": [
+        "Soy Graduado en Ingeniería Informática por la UIB, con mención en Inteligencia Artificial (2018–2022). Además, tengo un Máster en Seguridad Ofensiva (UCAM, 2023–2024) y actualmente curso un Máster en Investigación en Inteligencia Artificial (UNED, 2024–actualidad)."
+      ]
+    },
+    {
+      "tag": "habilidades",
+      "patterns": [
+        "qué lenguajes de programación usas",
+        "qué herramientas dominas",
+        "qué tecnologías manejas",
+        "qué skills tienes",
+        "con qué sueles trabajar",
+        "qué tecnologías conoces",
+        "qué lenguajes conoces",
+        "qué tecnologías utilizas",
+        "qué herramientas utilizas",
+        "cuáles son tus habilidades técnicas",
+        "qué stacks usas",
+        "qué sabes programar",
+        "en qué eres bueno",
+        "qué frameworks usas",
+        "dominas python?",
+        "qué experiencia tienes con aws",
+        "qué herramientas de data usas",
+        "qué tech stack tienes",
+        "qué usas para machine learning",
+        "sabes spark?",
+        "trabajas con tensorflow?",
+        "usas sql?"
+      ],
+      "responses": [
+        "Trabajo habitualmente con Python, R, Go y Ruby on Rails. También tengo experiencia en AWS, Spark, Linux, SQL, Scikit-learn, Keras, TensorFlow y Tableau."
+      ]
+    },
+    {
+      "tag": "proyectos",
+      "patterns": [
+        "qué proyectos personales has hecho",
+        "tienes algún proyecto propio",
+        "qué proyectos tienes",
+        "qué has desarrollado",
+        "qué has creado por tu cuenta",
+        "qué cosas has programado",
+        "qué proyectos interesantes tienes",
+        "me puedes hablar de tus proyectos",
+        "qué proyectos destacados tienes",
+        "qué has subido a github",
+        "qué trabajos personales has hecho",
+        "qué proyectos has publicado",
+        "qué cosas has construido",
+        "qué proyectos tecnológicos has hecho",
+        "qué cosas has creado",
+        "tienes proyectos de machine learning?",
+        "tienes proyectos en kaggle?",
+        "has hecho apps?",
+        "has hecho datasets propios?"
+      ],
+      "responses": [
+        "He publicado un dataset propio de ciberseguridad en Kaggle, desarrollado una app Flask con una GAN para detección de dígitos manuscritos, y creado una herramienta de línea de comandos para consultar registros DNS ('DNS Checker' en terminal)."
+      ]
+    },
+    {
+      "tag": "idiomas",
+      "patterns": [
+        "qué idiomas hablas",
+        "hablas inglés?",
+        "tienes buen nivel de inglés",
+        "hablas catalán",
+        "cuántos idiomas hablas",
+        "qué nivel de inglés tienes",
+        "qué idiomas sabes",
+        "sabes catalán?",
+        "sabes inglés?",
+        "hablas español?",
+        "cuál es tu nivel de idiomas",
+        "qué lenguas hablas",
+        "tienes certificación de inglés?",
+        "hablas varios idiomas?"
+      ],
+      "responses": [
+        "Hablo español y catalán de forma nativa, y tengo nivel B2 de inglés."
+      ]
+    },
+    {
+      "tag": "objetivo_profesional",
+      "patterns": [
+        "cuál es tu objetivo profesional",
+        "qué te gustaría hacer en el futuro",
+        "en qué área te quieres especializar",
+        "qué metas tienes",
+        "cuál es tu objetivo laboral",
+        "qué buscas profesionalmente",
+        "qué quieres conseguir en tu carrera",
+        "qué camino profesional quieres seguir",
+        "qué te gustaría dedicarte más adelante",
+        "cuál es tu dirección profesional",
+        "qué planes tienes a futuro",
+        "qué quieres hacer más adelante",
+        "cuál es tu meta profesional"
+      ],
+      "responses": [
+        "Mi objetivo profesional es consolidarme en el área de Ingeniería de Datos y Machine Learning, impulsando la transformación de datos en conocimiento mediante proyectos innovadores de Big Data y analítica avanzada."
+      ]
+    },
+    {
+      "tag": "contacto",
+      "patterns": [
+        "cómo puedo contactar contigo",
+        "me das tu linkedin",
+        "tienes linkedin?",
+        "me pasas tu github",
+        "cómo te contacto",
+        "cómo puedo hablar contigo",
+        "dónde puedo encontrarte",
+        "tienes perfil profesional?",
+        "tienes redes profesionales?",
+        "cuál es tu linkedin",
+        "cuál es tu github",
+        "tienes perfil en github?",
+        "me das tu correo?",
+        "cómo te puedo escribir"
+      ],
+      "responses": [
+        "Puedes contactarme en maciasalvasalva@gmail.com. También puedes ver mis proyectos en GitHub (github.com/MaciaKing) y mi perfil de LinkedIn (https://www.linkedin.com/in/maci%C3%A0-salv%C3%A0-739a6b196/)."
+      ]
+    },
+    {
+  "tag": "no_entendido",
+  "patterns": [],
+  "responses": [
+    "No acabo de entender lo que me preguntas. ¿Podrías reformularlo?",
+    "No estoy seguro de qué quieres decir. ¿Puedes darme más detalles?"
+  ]
+}
+
+  ]
+}
